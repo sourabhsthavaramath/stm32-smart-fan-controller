@@ -1,0 +1,20 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+*.su
+*.cyclo
+
+# Local IDE workspace and debug launch files
+.metadata/
+*.launch
+
+# Operating system files
+.DS_Store
+Thumbs.db
